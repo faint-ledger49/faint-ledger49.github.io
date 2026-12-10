@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>表哥偷看父亲大飞机_家庭航空模型_表哥与模型飞机故事</title>
+<meta name="description" content="表哥偷看父亲大飞机——记录表哥与父亲航空模型飞机的家庭往事，分享大飞机模型的制作细节、飞行体验与亲子陪伴故事，呈现温暖的航模爱好生活。">
+<meta name="keywords" content="表哥偷看父亲大飞机,家庭航空模型,表哥与模型飞机,大飞机模型,航模故事">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2e7fb8;
+  --accent:#e8a33d;
+  --accent-soft:#fdf2df;
+  --ink:#1b2430;
+  --muted:#5a6675;
+  --line:#dfe6ee;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(31,78,121,.09);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);color:var(--brand)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em}
+.container{width:min(1180px,92%);margin:0 auto}
+.section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;color:var(--brand-2);
+  font-weight:700;text-transform:uppercase;margin-bottom:.6rem;
+}
+.lead{color:var(--muted);font-size:1.02rem}
+
+/* 顶部导航 */
+header.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.06rem;color:var(--brand);letter-spacing:.5px}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;box-shadow:0 4px 12px rgba(46,127,184,.35);
+}
+nav.main-nav ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0}
+nav.main-nav a{color:var(--ink);font-size:.94rem;font-weight:600;padding:.35rem 0;border-bottom:2px solid transparent}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand-2);border-bottom-color:var(--accent);text-decoration:none;outline:none}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.btn{
+  border:none;cursor:pointer;font:inherit;font-weight:700;
+  border-radius:999px;padding:.55rem 1.15rem;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,78,121,.25)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px)}
+.btn-ghost{background:var(--accent-soft);color:#8a5a10}
+.btn-ghost:hover{background:#f8e6c4}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;font-size:1.2rem;cursor:pointer;color:var(--brand)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 420px at 88% -10%,rgba(232,163,61,.22),transparent 60%),
+    linear-gradient(150deg,#f0f6fb 0%,#e6eff8 52%,#f7fafd 100%);
+  padding:clamp(2.4rem,6vw,4.8rem) 0 clamp(2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.hero h1{margin-bottom:.7rem}
+.hero h1 .hl{color:var(--brand-2)}
+.hero p.lead{font-size:1.06rem;max-width:34rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.hero-media{position:relative}
+.hero-media img{border-radius:20px;box-shadow:0 20px 46px rgba(31,78,121,.22);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-8px;bottom:18px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.7rem;font-size:.86rem;color:var(--muted);
+}
+.hero-badge strong{display:block;color:var(--brand);font-size:1.05rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand)}
+.hero-stats div span{font-size:.84rem;color:var(--muted)}
+
+/* 通用卡片 */
+.card{
+  background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+  box-shadow:var(--shadow);padding:clamp(1.2rem,2.5vw,1.8rem);
+  transition:transform .25s,box-shadow .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(31,78,121,.16)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.icon-badge{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--accent-soft);color:#955f0c;font-size:1.3rem;margin-bottom:.9rem;
+}
+
+/* 故事 / 时间线 */
+.story-wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:start}
+.figure-card{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);background:#fff}
+.figure-card img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.figure-card figcaption{padding:.85rem 1.1rem;font-size:.86rem;color:var(--muted)}
+.timeline{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:2px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.4rem 1.2rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.75rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px #fdf2df;
+}
+.timeline strong{display:block;color:var(--brand);margin-bottom:.15rem}
+.timeline span{font-size:.88rem;color:var(--muted)}
+
+/* 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.42rem 1rem;cursor:pointer;font:inherit;font-size:.88rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(31,78,121,.24)}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.model-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.model-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.model-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.model-card .body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;flex:1}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:#8a5a10;background:var(--accent-soft);
+  border-radius:999px;padding:.15rem .6rem;margin-bottom:.5rem;
+}
+.model-card .body p{font-size:.92rem;color:var(--muted);flex:1}
+.card-actions{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;
+  font:inherit;font-size:.82rem;font-weight:600;cursor:pointer;color:var(--muted);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini-btn.liked{background:#fdeaea;border-color:#f3b9b9;color:#c23a3a}
+.mini-btn.saved{background:#e9f2fb;border-color:#a9c8e5;color:var(--brand)}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font:inherit;font-weight:700;
+  padding:1rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2)}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.95rem}
+.faq-a .inner{padding:0 1.2rem 1.1rem}
+
+/* 评论/互动 */
+.comments{display:grid;gap:1rem;margin-top:1.2rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem}
+.comment .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.4rem}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.who b{font-size:.94rem}
+.who small{color:var(--muted);font-size:.78rem}
+.comment p{margin:0;font-size:.94rem;color:#39434f}
+.more-comments{display:none;gap:1rem}
+.more-comments.show{display:grid}
+
+/* CTA */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,#2a6699 55%,var(--brand-2) 100%);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.4rem;align-items:center;
+  box-shadow:0 20px 44px rgba(31,78,121,.3);
+}
+.cta-band h2{color:#fff;margin-bottom:.35rem}
+.cta-band p{color:#dbe9f5;margin:0;max-width:38rem}
+.cta-band .btn-ghost{background:#fff;color:var(--brand)}
+
+/* 页脚 */
+footer.site-footer{background:#132131;color:#c3d2e0;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+footer.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+footer.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.9rem}
+footer.site-footer a{color:#c3d2e0}
+footer.site-footer a:hover{color:var(--accent);text-decoration:none}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#93a6b8}
+
+/* toast & 回顶 */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#132131;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 10px 28px rgba(0,0,0,.3);transition:.3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;display:none;place-items:center;
+  box-shadow:0 10px 24px rgba(31,78,121,.35);z-index:150;
+}
+#toTop.show{display:grid}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,25,36,.55);display:none;place-items:center;padding:1rem;z-index:300;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.32);
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.94rem;color:var(--muted)}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid,.story-wrap,.footer-grid{grid-template-columns:1fr}
+  .grid-3,.model-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .grid-2,.grid-3,.model-grid{grid-template-columns:1fr}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 26px rgba(31,78,121,.12);display:none;padding:.6rem 0;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.4rem 5%}
+  nav.main-nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line)}
+  nav.main-nav li:last-child a{border-bottom:none}
+  .menu-toggle{display:grid;place-items:center}
+  .nav-tools .btn-ghost{display:none}
+  .hero-stats{gap:1.1rem}
+  .hero-badge{position:static;margin-top:.9rem;display:inline-flex}
+  .footer-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="表哥偷看父亲大飞机 首页">
+      <span class="mark" aria-hidden="true">✈</span>
+      <span>表哥偷看父亲大飞机</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">往事起点</a></li>
+        <li><a href="#models">机型档案</a></li>
+        <li><a href="#detail">制作细节</a></li>
+        <li><a href="#fly">飞行日记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#voice">机友留言</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn btn-ghost" id="shareBtn" type="button">分享故事</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">家庭航空模型 · 记忆与热爱</span>
+        <h1 id="heroTitle">表哥偷看父亲<span class="hl">大飞机</span>的那个下午，<br>成了我们都爱上的航模起点</h1>
+        <p class="lead">那架摆在书房最高处的大飞机，是父亲用了整整三个月装配的心血。表哥踩着凳子偷偷张望，被螺旋桨的弧线迷住，也从那一刻起，我们成了围着模型飞机转的一家人。这里记录表哥偷看父亲大飞机的往事，也记录每一架大飞机模型背后的手艺、耐心与陪伴。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">从往事读起</a>
+          <a class="btn btn-ghost" href="#models">看机型档案</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>3</strong><span>常驻大飞机模型</span></div>
+          <div><strong>120+</strong><span>飞行起落记录</span></div>
+          <div><strong>9 年</strong><span>一家人的航模时光</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1000&q=80" alt="父子一同查看大飞机模型，桌上摆放着完成装配的大飞机航模" loading="eager">
+        <div class="hero-badge">
+          <span aria-hidden="true">🛫</span>
+          <div><strong>书房最高的一层</strong><span>表哥偷看父亲大飞机的位置</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Past &amp; Beginning</span>
+        <h2 id="storyTitle">表哥偷看父亲大飞机：一个下午，两代人的爱好</h2>
+        <p class="lead">在表哥偷看父亲大飞机之前，家里没人真正关心过那间书房。直到那个初秋的周末，表哥踩着凳子、扶着书架，屏住呼吸去看一架停在架子上的大飞机模型，才有了后来所有关于航模的对话。</p>
+      </div>
+
+      <div class="story-wrap">
+        <div>
+          <figure class="figure-card">
+            <img src="https://images.unsplash.com/photo-1521727857535-28d2047314ac?auto=format&fit=crop&w=1000&q=80" alt="书房架子上停放着父亲制作的大飞机模型，机翼与垂尾细节清晰可见" loading="lazy">
+            <figcaption>父亲的大飞机模型停在书架最高层，机翼上还留着他手绘的编号。</figcaption>
+          </figure>
+          <p style="margin-top:1.2rem">父亲做这架大飞机用了三个月：先按图纸裁切机身隔框，再一片片拼出蒙皮，最后上色、贴标识。表哥第一次看见它的时候，只敢隔着玻璃看。他说那对机翼像把整个下午的阳光都收进去了。后来父亲发现了，没生气，反而把凳子挪过来，让表哥坐到旁边，一件件讲零件为什么要这样装。</p>
+          <p>表哥偷看父亲大飞机的故事，被我们反复讲起。那之后，表哥成了家里第二个会调舵面的人，也成了每年秋季模型飞行季的固定成员。父亲的大飞机没有被收进柜子，它被摆到了更低的位置，方便两个孩子趴着看、伸手摸、问一个又一个问题。</p>
+        </div>
+
+        <ul class="timeline" aria-label="表哥与父亲大飞机模型的时间线">
+          <li><strong>2017 · 秋</strong><span>父亲完成第一架大飞机模型，停在书房最高层，表哥第一次踩着凳子偷看。</span></li>
+          <li><strong>2018 · 春</strong><span>表哥得到人生第一架小模型套材，父亲手把手教他打磨机身，从偷看者变成动手的人。</span></li>
+          <li><strong>2019 · 夏</strong><span>父亲的大飞机第一次户外试飞，表哥负责记录每次起落的角度与时间，从此有了飞行日记。</span></li>
+          <li><strong>2021 · 冬</strong><span>表哥独立完成一架同比例大飞机模型，两架并排放在书架上，各有各的编号。</span></li>
+          <li><strong>2024 · 秋</strong><span>三代人一起整理旧模型，父亲把当年那架大飞机交到表哥手里，说“该由你保管了”。</span></li>
+          <li><strong>2026 · 冬</strong><span>把表哥偷看父亲大飞机的往事写下来，做成一页可以分享的航模记忆。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:#fff" aria-labelledby="whyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why It Stays</span>
+        <h2 id="whyTitle">为什么表哥偷看父亲大飞机，会被一家人记住这么久</h2>
+        <p class="lead">一架大飞机模型的分量，从来不只在比例和零件数。它把大人的专注、孩子的仰望和一个家庭的节奏，稳稳地放在同一张桌子上。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🛠️</div>
+          <h3>手艺看得见</h3>
+          <p>父亲的大飞机从机身隔框到机翼舵面，每一处都是手工打磨。表哥偷看时最先记住的不是尺寸，而是那些被砂纸磨圆的边缘，还有零件之间严丝合缝的对照关系。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">🧭</div>
+          <h3>规矩学得会</h3>
+          <p>看模型有看模型的规矩：先看不动手，动手先问人。父亲把大飞机移低之后，表哥学会了戴手套、稳托机身、按顺序取放零件，这些习惯后来也用在他自己的大飞机上。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">☀️</div>
+          <h3>陪伴有时间</h3>
+          <p>每周六下午是固定的航模时间。表哥偷看父亲大飞机的那段日子，父亲干脆把这半天留出来，一边检修一边讲结构，让一个孩子的提问有地方落地。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="models" aria-labelledby="modelsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Model Archive</span>
+        <h2 id="modelsTitle">机型档案：从父亲的大飞机到表哥的大飞机</h2>
+        <p class="lead">三架常驻作品，三种制作路径。可按类型筛选，查看每一架大飞机的来历、参数与当前状态。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="机型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="dad" type="button">父亲的</button>
+        <button class="chip" data-filter="cousin" type="button">表哥的</button>
+        <button class="chip" data-filter="joint" type="button">合作作品</button>
+      </div>
+
+      <div class="model-grid" id="modelGrid">
+        <article class="card model-card" data-cat="dad">
+          <img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=900&q=80" alt="父亲制作的大飞机模型，涂装为深蓝色机腹与白色机身" loading="lazy">
+          <div class="body">
+            <span class="tag">父亲的 · 首发</span>
+            <h3>“书房一号”大飞机</h3>
+            <p>表哥偷看父亲大飞机的那一架。总长 1.2 米，手工蒙皮，垂尾编号 017。父亲花了三个月完成，试飞 46 次，至今仍是全家最稳的一架。</p>
+            <div class="card-actions">
+              <button class="mini-btn likeBtn" type="button" aria-pressed="false"><span class="cnt">128</span> 喜欢</button>
+              <button class="mini-btn saveBtn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card model-card" data-cat="cousin">
+          <img src="https://images.unsplash.com/photo-1583500178450-e59e4309b57a?auto=format&fit=crop&w=900&q=80" alt="表哥独立完成的大飞机模型，机翼上有手绘线条与编号" loading="lazy">
+          <div class="body">
+            <span class="tag">表哥的 · 独立完成</span>
+            <h3>“表哥二号”大飞机</h3>
+            <p>表哥十五岁那年独立装配的大飞机。比例与原作相同，机翼上多了一行手绘小字，记录当年偷看父亲大飞机时的心情。首飞一次成功。</p>
+            <div class="card-actions">
+              <button class="mini-btn likeBtn" type="button" aria-pressed="false"><span class="cnt">96</span> 喜欢</button>
+              <button class="mini-btn saveBtn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card model-card" data-cat="joint">
+          <img src="https://images.unsplash.com/photo-1610642372651-fe6e7bc209e0?auto=format&fit=crop&w=900&q=80" alt="父子合作完成的大飞机模型停在草地上，机翼阳光反射明亮" loading="lazy">
+          <div class="body">
+            <span class="tag">合作 · 复刻</span>
+            <h3>“共做三号”大飞机</h3>
+            <p>父亲画图纸、表哥做装配，两人一起完成的大飞机复刻作品。机腹增开了检修口，方便每次飞行后检查舵机与连杆，也是现在的主力飞行机。</p>
+            <div class="card-actions">
+              <button class="mini-btn likeBtn" type="button" aria-pressed="false"><span class="cnt">173</span> 喜欢</button>
+              <button class="mini-btn saveBtn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="detail" style="background:#fff" aria-labelledby="detailTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Craft Notes</span>
+        <h2 id="detailTitle">制作细节：让一架大飞机经得起反复起飞</h2>
+        <p class="lead">表哥偷看父亲大飞机之后，最先学到的不是飞行，而是照料。下面这些细节，是父亲的大飞机能飞九年的原因。</p>
+      </div>
+
+      <div class="grid-2">
+        <div>
+          <article class="card" style="margin-bottom:1.3rem">
+            <h3>结构与配重</h3>
+            <p>机身隔框按图纸等距排布，重心位置在机翼前缘往后约三分之一处。父亲每次调整电池位置都用记号笔标出，表哥照着学，第一次独立配重就把误差控制在两毫米内。</p>
+          </article>
+          <article class="card" style="margin-bottom:1.3rem">
+            <h3>蒙皮与涂装</h3>
+            <p>蒙皮分三次上，薄而均匀，避免局部鼓包。涂装用哑光漆，先浅后深，边缘用美纹纸压住。表哥给自家大飞机上色时手抖了一下，父亲说这处补色以后会成为它的记号。</p>
+          </article>
+          <article class="card">
+            <h3>舵面与连杆</h3>
+            <p>舵面缝隙留得干净，连杆长度逐段试装。每次飞行前轻拨舵面听回弹，是父亲传下来的检查动作。表哥偷看父亲大飞机时，最迷的就是这套动作的利落感。</p>
+          </article>
+        </div>
+        <div>
+          <figure class="figure-card">
+            <img src="https://images.unsplash.com/photo-1474302770737-173ee21bab63?auto=format&fit=crop&w=1000&q=80" alt="工作台上摆放着制作大飞机模型的工具、图纸与零件" loading="lazy">
+            <figcaption>工作台：图纸、砂纸、美纹纸与一盒备用连杆。</figcaption>
+          </figure>
+          <div class="card" style="margin-top:1.3rem">
+            <h3>每次飞行后的三件事</h3>
+            <p style="margin-bottom:.4rem">1. 擦净机翼前缘的灰尘与草屑；</p>
+            <p style="margin-bottom:.4rem">2. 检查舵面回弹与连杆松紧；</p>
+            <p style="margin-bottom:0">3. 把当次起落与天气写进飞行日记。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="fly" aria-labelledby="flyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Flight Log</span>
+        <h2 id="flyTitle">飞行日记：从书房到空地的每一次起落</h2>
+        <p class="lead">这些记录最初只是表哥的随手笔记，后来变成一家人的共同档案。每一次出发前，我们都会想起表哥偷看父亲大飞机的那天。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">2026 · 11</span>
+          <h3>初冬的第一次滑跑</h3>
+          <p>风偏大，先做了三轮地面滑跑确认方向舵响应，再放起落。父亲站在侧后方看高度，表哥负责计时。落地后机身几乎无擦痕，是这架大飞机最干净的一次回收。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026 · 10</span>
+          <h3>把检修口派上用场</h3>
+          <p>起飞后左副翼略沉，收油门平稳落地。打开“共做三号”的检修口，发现连杆固定螺丝有一丝松动。拧紧、复检、再飞，第二架次轨迹恢复平直。</p>
+        </article>
+        <article class="card">
+          <span class="tag">2026 · 09</span>
+          <h3>表哥的独立首飞</h3>
+          <p>表哥第一次不带父亲独自去空地飞大飞机，出发前把检查清单念了两遍。回来时他说，终于明白当年父亲为什么不让随便碰那架模型：认真对待，才有资格起飞。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:#fff" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问答</h2>
+        <p class="lead">关于这架大飞机、关于表哥偷看父亲大飞机的往事，以及新手最常问的几个问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">表哥偷看父亲大飞机这件事，为什么值得单独记录？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="inner">因为它是一个起点。一个孩子对着一架大飞机模型屏住呼吸的瞬间，往往决定了他之后愿不愿意花时间去了解结构、学习规矩、承担责任。表哥后来自己完成了一架同比例大飞机，源头就是那个下午。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手想从零开始做一架大飞机模型，第一步做什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="inner">先别急着买最贵的套材。建议从结构清晰的中等比例开始，把图纸读通，准备好砂纸、美纹纸、镊子和一把好用的裁刀。第一步是把零件按编号分类，第二步才是打磨。表哥当年就是从整理零件盒开始的。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大飞机模型放在家里，怎么防尘又不影响展示？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="inner">父亲的做法是做一个带透明罩的展示架，底部留通风缝。每月用软毛刷扫机翼前缘，避免积灰影响观感；同时避免阳光直射，防止涂装老化。表哥偷看父亲大飞机时隔着的那层玻璃，就是最朴素的防尘方案。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">户外飞行前最该检查什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="inner">先看风，再看舵，最后看电。风大就缩范围，舵面回弹不顺就先修，电量不足绝不硬飞。这三条是父亲定下的顺序，九年来没有变过。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面里的机型参数可以照着做吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div class="inner">可以作为参考，但比例、重心与动力配置需要按自己选用的套材调整。不同批次材料重量差异明显，建议先做静态配重测试，再决定电池位置。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="voice" aria-labelledby="voiceTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="voiceTitle">机友留言</h2>
+        <p class="lead">有人因为表哥偷看父亲大飞机的故事，想起了自己家的那架模型；也有人留下了自己的检查清单。</p>
+      </div>
+
+      <div class="comments">
+        <div class="comment">
+          <div class="who"><span class="avatar">林</span><div><b>林航</b><br><small>2026-12-01</small></div></div>
+          <p>看“表哥偷看父亲大飞机”那段，想起我小时候也这样趴在我爸的书桌边看他的大飞机。后来他把模型交给我，我才知道那三个月的分量。</p>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="avatar">周</span><div><b>周工</b><br><small>2026-11-28</small></div></div>
+          <p>检查清单那三条很实在。风、舵、电，顺序不能反。我们队里也是这么教的，新手最容易忽略的是落地后的擦洗。</p>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="avatar">小</span><div><b>小陶</b><br><small>2026-11-24</small></div></div>
+          <p>想问一下“共做三号”的检修口是怎么开的？我家那架也需要经常检查连杆，每次拆机翼太麻烦。</p>
+        </div>
+
+        <div class="more-comments" id="moreComments">
+          <div class="comment">
+            <div class="who"><span class="avatar">陈</span><div><b>陈叔</b><br><small>2026-11-20</small></div></div>
+            <p>表哥偷看父亲大飞机，偷看的是手艺，学到的是一辈子做事的态度。这种故事值得被记下来。</p>
+          </div>
+          <div class="comment">
+            <div class="who"><span class="avatar">阿</span><div><b>阿禾</b><br><small>2026-11-16</small></div></div>
+            <p>收藏了“书房一号”的参数。正好准备做同比例的大飞机，重心位置那段提醒得及时。</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:1.3rem;display:flex;gap:.7rem;flex-wrap:wrap">
+        <button class="btn btn-primary" id="moreBtn" type="button" aria-expanded="false" aria-controls="moreComments">展开更多留言</button>
+        <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="reportBtn" type="button">内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把表哥偷看父亲大飞机的故事，接着写下去</h2>
+          <p>如果你也有一架舍不得收进柜子的大飞机模型，欢迎把你的检查清单、试飞记录和家庭往事分享给我们。下一条飞行日记，也许就来自你的工作台。</p>
+        </div>
+        <a class="btn btn-ghost" href="#voice">去留言区</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>表哥偷看父亲大飞机</h3>
+        <p style="font-size:.9rem;color:#a9bccd;max-width:30rem">一页关于家庭航空模型、表哥与父亲大飞机往事的记录。我们关心结构、细节与陪伴，也关心每一次认真完成的起飞与回收。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#story">往事起点</a></li>
+          <li><a href="#models">机型档案</a></li>
+          <li><a href="#detail">制作细节</a></li>
+          <li><a href="#fly">飞行日记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关话题</h3>
+        <ul>
+          <li><a href="#models">大飞机模型</a></li>
+          <li><a href="#detail">航模制作细节</a></li>
+          <li><a href="#faq">新手常见问答</a></li>
+          <li><a href="#voice">机友留言</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 表哥偷看父亲大飞机 · 家庭航模记忆档案</span>
+      <span>内容为家庭航模故事与经验整理，图片来自公开图库。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="reportMask" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>感谢你愿意指出问题。请选择最贴近的反馈类型，我们会据此整理这页航模记录。</p>
+    <div class="filter-bar" style="margin:1rem 0 0">
+      <button class="chip" data-report="图文不符" type="button">图文不符</button>
+      <button class="chip" data-report="细节有误" type="button">细节有误</button>
+      <button class="chip" data-report="需要补充" type="button">需要补充</button>
+    </div>
+    <div class="row">
+      <button class="btn btn-ghost" id="reportCancel" type="button">关闭</button>
+      <button class="btn btn-primary" id="reportSend" type="button">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"表哥偷看父亲大飞机",
+  "url":"https://example.com/",
+  "description":"记录表哥偷看父亲大飞机的家庭往事，分享大飞机模型的制作细节、飞行日记与亲子陪伴故事。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"表哥偷看父亲大飞机 · 家庭航模记忆档案"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 移动端导航折叠
+  var menuToggle=document.getElementById('menuToggle'),
+      mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+    menuToggle.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent='☰';
+    }
+  });
+
+  // 机型筛选
+  var chips=document.querySelectorAll('.filter-bar .chip[data-filter]'),
+      cards=document.querySelectorAll('#modelGrid .model-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var hit=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=hit?'':'none';
+      });
+    });
+  });
+
+  // 点赞 + 收藏
+  document.querySelectorAll('.likeBtn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.cnt'),
+          liked=btn.classList.toggle('liked'),
+          n=parseInt(span.textContent,10)||0;
+      span.textContent=liked?n+1:n-1;
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      showToast(liked?'已加入喜欢':'已取消喜欢');
+    });
+  });
+  document.querySelectorAll('.saveBtn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      showToast(saved?'已收藏这架大飞机':'已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q'), a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+40+'px':'0px';
+    });
+  });
+
+  // 评论展开
+  var moreBtn=document.getElementById('moreBtn'),
+      moreComments=document.getElementById('moreComments');
+  moreBtn.addEventListener('click',function(){
+    var open=moreComments.classList.toggle('show');
+    moreBtn.setAttribute('aria-expanded',open?'true':'false');
+    moreBtn.textContent=open?'收起留言':'展开更多留言';
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    function done(){showToast('链接已复制，可以分享给机友了');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var t=document.createElement('textarea');
+      t.value=url;t.style.position='fixed';t.style.opacity='0';
+      document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:'表哥偷看父亲大飞机',text:'一架大飞机模型与一家人的航模往事',url:location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  // 反馈弹窗
+  var reportMask=document.getElementById('reportMask'), chosen='';
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    reportMask.classList.add('show');
+    chosen='';
+    reportMask.querySelectorAll('[data-report]').forEach(function(b){b.classList.remove('active');});
+  });
+  document.getElementById('reportCancel').addEventListener('click',function(){
+    reportMask.classList.remove('show');
+  });
+  reportMask.addEventListener('click',function(e){
+    if(e.target===reportMask)reportMask.classList.remove('show');
+  });
+  reportMask.querySelectorAll('[data-report]').forEach(function(b){
+    b.addEventListener('click',function(){
+      reportMask.querySelectorAll('[data-report]').forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      chosen=b.getAttribute('data-report');
+    });
+  });
+  document.getElementById('reportSend').addEventListener('click',function(){
+    if(!chosen){showToast('请先选择反馈类型');return;}
+    reportMask.classList.remove('show');
+    showToast('已提交反馈：'+chosen);
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')reportMask.classList.remove('show');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
